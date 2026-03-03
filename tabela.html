@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--<style> USANDO CSS
+        thead {
+            background-color: gray;
+            color: white; /* cor do texto */
+        }
+
+        table {
+            border-collapse: collapse; /* deixa mais bonito */
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+    </style>-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela</title>
+</head>
+<body>
+    <div align="center">
+    <h1>Tabela</h1>
+    <table width="900" border="2">
+        <thead bgcolor="gray">
+            <th>Nome</th>
+            <th>Idade</th>
+            <th>Cidade</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>João</td>
+                <td>24</td>
+                <td>Ceilândia</td>
+            </tr>
+            <tr>
+                <td>Júnior</td>
+                <td>15</td>
+                <td>Taguatinga</td>
+            </tr>
+            <tr>
+                <td>Jorge</td>
+                <td>10</td>
+                <td>Àguas Claras</td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+    <div align="center">
+        <h1>Tabela Rowspan</h1>
+        <table width="900" border="2">
+            <thead bgcolor="gray">
+                <th>Dia</th>
+                <th>Hora</th>
+                <th>Matéria</th>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2">Segunda</td>
+                    <td>08:00</td>
+                    <td>Português</td>
+                </tr>
+                <tr>
+                    <td>09:00</td>
+                    <td>Matemática</td>
+                </tr>
+                <tr>
+                    <td>Terça</td>
+                    <td>08:00</td>
+                    <td>Geografia</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+     <div align="center">
+        <h1>Tabela Colspan</h1>
+        <table width="900" border="2">
+            <thead bgcolor="gray">
+                <tr>
+                    <th colspan="3">CRONOGRAMA DE ESTUDOS</th>
+                </tr>
+                <tr>
+                    <th>Dia</th>
+                    <th>Hora</th>
+                    <th>Matéria</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Segunda</td>
+                    <td>08:00</td>
+                    <td>Matemática</td>
+                </tr>
+                <tr>
+                    <td>Terça</td>
+                    <td>08:00</td>
+                    <td>Português</td>
+                </tr>
+                <tr>
+                    <td>Quarta</td>
+                    <td>08:00</td>
+                    <td>Geografia</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div align="center">
+        <a href="primeiro.html">Voltar</a>
+    </div>
+</body>
+</html>
